@@ -1,0 +1,6 @@
+{
+  "name": "聖殿古卷塔羅室",
+  "description": "結合古卷美學與二十二張大阿爾克那典藏的純靜態單頁式塔羅占卜聖殿，支援多種牌陣儀式、正逆位釋義與本地占卜手札紀錄。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

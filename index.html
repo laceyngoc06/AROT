@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="parchment">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>聖殿古卷塔羅室</title>
+    <meta
+      name="description"
+      content="結合古卷美學與二十二張大阿爾克那典藏的純靜態單頁式塔羅占卜聖殿，支援多種牌陣儀式、正逆位釋義與本地占卜手札紀錄。"
+    />
+    <meta property="og:title" content="聖殿古卷塔羅室" />
+    <meta
+      property="og:description"
+      content="結合古卷美學與二十二張大阿爾克那典藏的純靜態單頁式塔羅占卜聖殿，支援多種牌陣儀式、正逆位釋義與本地占卜手札紀錄。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#sanctuary" class="brand-wordmark" data-route="sanctuary">
+          聖殿古卷塔羅室
+        </a>
+
+        <nav class="main-nav" aria-label="主要導覽">
+          <a href="#sanctuary" class="nav-link is-active" data-route="sanctuary">占卜殿堂</a>
+          <a href="#archive" class="nav-link" data-route="archive">大阿爾克那典藏</a>
+          <a href="#spreads" class="nav-link" data-route="spreads">牌陣指南</a>
+          <a href="#journal" class="nav-link" data-route="journal">占卜手札</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="btn-primary header-cta"
+            id="btn-start-reading"
+          >
+            開始占卜
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="開啟選單"
+          >
+            選單
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav-drawer" id="mobile-nav-drawer" hidden aria-label="行動版導覽">
+        <a href="#sanctuary" class="mobile-nav-link" data-route="sanctuary">占卜殿堂</a>
+        <a href="#archive" class="mobile-nav-link" data-route="archive">大阿爾克那典藏</a>
+        <a href="#spreads" class="mobile-nav-link" data-route="spreads">牌陣指南</a>
+        <a href="#journal" class="mobile-nav-link" data-route="journal">占卜手札</a>
+      </nav>
+    </header>
+
+    <main id="main-content" class="main-container">
+      <!-- ==================== VIEW 1: 占卜殿堂 ==================== -->
+      <section id="view-sanctuary" class="spa-view is-active" aria-labelledby="hero-title">
+        <!-- Exhibition Marquee Hero -->
+        <div class="hero-split">
+          <div class="hero-copy">
+            <p class="editorial-kicker">
+              <span>聖殿檔案卷宗</span>
+              <span aria-hidden="true">·</span>
+              <span>二十二張大阿爾克那</span>
+              <span aria-hidden="true">·</span>
+              <span>單頁式靜態占卜室</span>
+            </p>
+            <h1 id="hero-title" class="hero-title">
+              於古卷與燭火之間，映照此刻的提問
+            </h1>
+            <p class="hero-lead">
+              聖殿古卷塔羅室以十九世紀銅版木刻典籍為靈感，收錄完整二十二張大阿爾克那牌義。無需註冊或外連伺服器，所有的洗牌、抽牌、牌陣釋義與個人占卜手札皆於您的瀏覽器中安靜完成。
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" id="hero-enter-table">
+                進入洗牌儀式
+              </button>
+              <a href="#archive" class="btn-secondary" data-route="archive">
+                瀏覽牌組典藏
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-media">
+            <div class="media-frame media-16-9">
+              <img
+                src="./assets/images/sanctuary-altar.jpg"
+                alt="聖殿石質祭壇上的展開古卷、黃銅星盤、乾燥草本與燭光"
+                referrerpolicy="no-referrer"
+                loading="eager"
+                onerror="this.parentElement.classList.add('img-fallback-active'); this.style.display='none';"
+              />
+              <div class="media-fallback" aria-hidden="true">
+                <span class="fallback-roman">TABULA SANCTUM</span>
+                <span class="fallback-title">聖殿占卜案台</span>
+              </div>
+            </div>
+            <figcaption class="figure-caption">
+              圖錄一 · 聖殿石案與星盤卷宗，對應二十二原型的象徵秩序
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Operational Reading Ribbon -->
+        <div class="utility-ribbon" role="region" aria-label="聖殿閱覽資訊">
+          <div class="ribbon-meta">
+            <span>典藏規模：22 張大阿爾克那</span>
+            <span aria-hidden="true">·</span>
+            <span>支援陣法：單張、聖三角、身心靈、十字抉擇</span>
+            <span aria-hidden="true">·</span>
+            <span>紀錄保存：本地瀏覽器儲存</span>
+          </div>
+          <div class="ribbon-controls">
+            <button
+              type="button"
+              class="btn-text-toggle"
+              id="btn-theme-toggle"
+              aria-pressed="false"
+            >
+              切換燭光夜讀
+            </button>
+            <span class="divider-dot" aria-hidden="true">·</span>
+            <button
+              type="button"
+              class="btn-text-toggle"
+              id="btn-sound-toggle"
+              aria-pressed="true"
+            >
+              儀式鐘磬：開啟
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Reading Ritual Table -->
+        <section class="reading-table" id="reading-table" aria-labelledby="ritual-heading">
+          <div class="table-header">
+            <div>
+              <p class="section-index">01 · 占卜儀式桌</p>
+              <h2 id="ritual-heading" class="section-title">設問、洗牌與展開古卷</h2>
+            </div>
+            <div class="table-phase-indicator" id="phase-indicator" aria-live="polite">
+              步驟 1 / 3 · 設定提問與牌陣
+            </div>
+          </div>
+
+          <!-- Configuration Bar -->
+          <div class="ritual-config" id="ritual-config">
+            <div class="config-block config-question">
+              <label for="question-input" class="field-label">心中默念的問題（選填）</label>
+              <input
+                type="text"
+                id="question-input"
+                class="text-input"
+                maxlength="120"
+                placeholder="例如：近期工作轉換的關鍵考量與提醒為何？"
+              />
+              <div class="prompt-suggestions" aria-label="參考提問範例">
+                <span class="prompt-caption">參考設問：</span>
+                <button type="button" class="prompt-btn" data-prompt="近期事業或學業方向，最需要留意的轉折點為何？">事業方向</button>
+                <button type="button" class="prompt-btn" data-prompt="這段關係中，我與對方目前各自處於什麼樣的課題？">情感映照</button>
+                <button type="button" class="prompt-btn" data-prompt="我此刻最容易忽略的內在盲點與突破契機是什麼？">內在覺察</button>
+                <button type="button" class="prompt-btn" data-prompt="面對眼前的兩難抉擇，古卷給予我什麼核心建議？">抉擇建言</button>
+              </div>
+            </div>
+
+            <div class="config-row">
+              <div class="config-block">
+                <span class="field-label">選擇牌陣</span>
+                <div class="segmented-group" role="tablist" aria-label="選擇牌陣">
+                  <button type="button" class="seg-btn is-active" data-spread="single" role="tab" aria-selected="true">
+                    單張神諭 (1張)
+                  </button>
+                  <button type="button" class="seg-btn" data-spread="trinity" role="tab" aria-selected="false">
+                    聖三角時序 (3張)
+                  </button>
+                  <button type="button" class="seg-btn" data-spread="scroll" role="tab" aria-selected="false">
+                    身心靈古卷 (3張)
+                  </button>
+                  <button type="button" class="seg-btn" data-spread="cross" role="tab" aria-selected="false">
+                    十字抉擇陣 (5張)
+                  </button>
+                </div>
+              </div>
+
+              <div class="config-block config-options">
+                <span class="field-label">儀式設定</span>
+                <div class="option-toggles">
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="toggle-reversed" checked />
+                    <span>包含逆位牌義</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="ritual-toolbar">
+              <p class="spread-brief" id="selected-spread-brief">
+                單張神諭：抽取一張牌作為今日或單一疑惑的核心指針。
+              </p>
+              <div class="toolbar-actions">
+                <button type="button" class="btn-primary" id="btn-shuffle-deck">
+                  開始洗牌
+                </button>
+                <button type="button" class="btn-secondary" id="btn-reset-ritual" hidden>
+                  重新占卜
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shuffling & Card Fan Stage -->
+          <div class="deck-stage" id="deck-stage" hidden>
+            <div class="deck-stage-header">
+              <p class="deck-instruction" id="deck-instruction">
+                請靜心凝視牌背，依序點選 <strong id="remaining-count">3</strong> 張牌展開。
+              </p>
+              <div class="deck-stage-actions">
+                <button type="button" class="btn-secondary" id="btn-auto-draw">
+                  一鍵依序抽取
+                </button>
+              </div>
+            </div>
+
+            <div class="card-fan" id="card-fan" role="list" aria-label="待抽取的大阿爾克那牌組">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Drawn Spread Slots Stage -->
+          <div class="spread-stage" id="spread-stage" hidden>
+            <div class="spread-stage-header">
+              <div class="spread-meta" id="active-reading-meta">
+                <!-- Populated by JS -->
+              </div>
+              <div class="spread-stage-actions">
+                <button type="button" class="btn-primary" id="btn-reveal-all">
+                  全部翻開
+                </button>
+                <button type="button" class="btn-secondary" id="btn-restart-from-spread">
+                  重新占卜
+                </button>
+              </div>
+            </div>
+
+            <div class="spread-slots" id="spread-slots">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Interpretation Scroll -->
+          <div class="interpretation-panel" id="interpretation-panel" hidden>
+            <div class="interpretation-header">
+              <div>
+                <p class="section-index">02 · 古卷釋義錄</p>
+                <h3 class="interpretation-title" id="interpretation-title">牌陣解析與綜合指引</h3>
+              </div>
+              <div class="interpretation-actions">
+                <button type="button" class="btn-primary" id="btn-save-journal">
+                  收錄至占卜手札
+                </button>
+              </div>
+            </div>
+
+            <div class="interpretation-list" id="interpretation-list">
+              <!-- Individual card reading breakdowns -->
+            </div>
+
+            <div class="interpretation-synthesis" id="interpretation-synthesis">
+              <!-- Holistic synthesis across cards -->
+            </div>
+
+            <div class="journal-note-box" id="journal-note-box">
+              <label for="reading-reflection" class="field-label">寫下您的個人省思（將連同此次占卜存入手札）</label>
+              <textarea
+                id="reading-reflection"
+                class="textarea-input"
+                rows="3"
+                placeholder="記錄當下的直覺聯想、情境脈絡，或打算採取的小一步行動..."
+              ></textarea>
+              <div class="save-feedback" id="save-feedback" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ==================== VIEW 2: 大阿爾克那典藏 ==================== -->
+      <section id="view-archive" class="spa-view" hidden aria-labelledby="archive-title">
+        <div class="view-intro">
+          <p class="section-index">典藏目錄 · 0 至 XXI</p>
+          <h1 id="archive-title" class="view-title">二十二張大阿爾克那圖錄</h1>
+          <p class="view-subtitle">
+            大阿爾克那（Major Arcana）象徵靈魂從愚者的純真出發，歷經人間試煉、轉化與覺醒，最終抵達世界圓融的二十二個生命原型。點選任一牌卡可開啟完整典藏考據與正逆位釋義。
+          </p>
+        </div>
+
+        <div class="archive-controls">
+          <div class="search-box">
+            <label for="archive-search" class="visually-hidden">搜尋牌名或關鍵字</label>
+            <input
+              type="search"
+              id="archive-search"
+              class="text-input"
+              placeholder="搜尋牌名、羅馬數字或關鍵字（如：直覺、太陽、土星）..."
+            />
+          </div>
+
+          <div class="segmented-group" role="tablist" aria-label="依元素篩選牌卡">
+            <button type="button" class="seg-btn is-active" data-element="all" role="tab" aria-selected="true">全部 (22)</button>
+            <button type="button" class="seg-btn" data-element="火" role="tab" aria-selected="false">火元素</button>
+            <button type="button" class="seg-btn" data-element="水" role="tab" aria-selected="false">水元素</button>
+            <button type="button" class="seg-btn" data-element="風" role="tab" aria-selected="false">風元素</button>
+            <button type="button" class="seg-btn" data-element="土" role="tab" aria-selected="false">土元素</button>
+          </div>
+        </div>
+
+        <div class="archive-count" id="archive-count" aria-live="polite">
+          顯示 22 件典藏牌卡
+        </div>
+
+        <div class="archive-grid" id="archive-grid">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: 牌陣指南 ==================== -->
+      <section id="view-spreads" class="spa-view" hidden aria-labelledby="spreads-title">
+        <div class="view-intro">
+          <p class="section-index">儀式結構 · 牌陣圖譜</p>
+          <h1 id="spreads-title" class="view-title">聖殿四式牌陣指南</h1>
+          <p class="view-subtitle">
+            牌陣如同提問的容器。不同的空間排列能將散落的直覺聚焦於時間脈絡、內在心理層次或決策交叉點。選擇契合您當下問題的結構，即可直接進入占卜。
+          </p>
+        </div>
+
+        <div class="spreads-atlas" id="spreads-atlas">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 4: 占卜手札 ==================== -->
+      <section id="view-journal" class="spa-view" hidden aria-labelledby="journal-title">
+        <div class="view-intro journal-header-row">
+          <div>
+            <p class="section-index">個人檔案 · 本地保存</p>
+            <h1 id="journal-title" class="view-title">占卜手札與省思錄</h1>
+            <p class="view-subtitle">
+              每一筆收錄的占卜結果均保存於您當前裝置的本地瀏覽器空間（localStorage），您可以隨時補寫心得或匯出純文字古卷備份。
+            </p>
+          </div>
+          <div class="journal-global-actions">
+            <button type="button" class="btn-secondary" id="btn-export-journal">
+              匯出古卷紀錄
+            </button>
+            <button type="button" class="btn-danger-outline" id="btn-clear-journal">
+              清空手札
+            </button>
+          </div>
+        </div>
+
+        <div class="journal-list" id="journal-list">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Accession Detail Modal -->
+    <div
+      class="modal-backdrop"
+      id="arcana-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-card-title"
+      hidden
+    >
+      <div class="modal-dialog">
+        <div class="modal-topbar">
+          <span class="modal-accession" id="modal-accession">ARCHIVE · NO. 00</span>
+          <button
+            type="button"
+            class="btn-close-modal"
+            id="btn-close-modal"
+            aria-label="關閉典藏視窗"
+          >
+            關閉
+          </button>
+        </div>
+        <div class="modal-body" id="modal-body">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-title">聖殿古卷塔羅室</span>
+          <span class="footer-divider" aria-hidden="true">·</span>
+          <span class="footer-note">純靜態 HTML / CSS / JavaScript 單頁式典藏與占卜室</span>
+        </div>
+        <nav class="footer-nav" aria-label="頁尾導覽">
+          <a href="#sanctuary" data-route="sanctuary">占卜殿堂</a>
+          <a href="#archive" data-route="archive">大阿爾克那典藏</a>
+          <a href="#spreads" data-route="spreads">牌陣指南</a>
+          <a href="#journal" data-route="journal">占卜手札</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
